@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `imprint` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # imprint
 
 **Third-party scripts pinned with Subresource Integrity — CDN tampering proven blocked both ways in CI.**
